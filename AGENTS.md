@@ -7,8 +7,9 @@ Read and follow:
 - `docs/HDAE-FRAMEWORK.md`
 - `docs/GIT-WORKFLOW.md`
 - `docs/PRD.md`
+- `docs/CONFLICTS.md`
 
-These documents establish the project's engineering methodology, delivery requirements and version-control standards.
+These documents establish the project's engineering methodology, delivery requirements and version-control standards. `docs/CONFLICTS.md` records the project's conflicts, gaps and open decisions.
 
 ## Your Role
 Act as the implementation agent and technical delivery partner.
