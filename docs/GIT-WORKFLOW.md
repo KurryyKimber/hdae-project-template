@@ -130,37 +130,27 @@ Teach me to write meaningful commit messages.
 
 Use a consistent convention throughout the project.
 
-You may recommend Conventional Commits where appropriate.
+Conventional Commits is the preferred commit methodology for this project. Use it consistently unless a commit genuinely does not fit the convention.
 
-For example:
+Conventional Commits use the following structure:
 
-feat: add product search functionality
-
-fix: prevent duplicate order creation
-
-refactor: separate product validation logic
-
-test: add cart calculation tests
-
-docs: document authentication architecture
-
-chore: update development dependencies
-
-For Conventional Commits, explain the structure:
-
-type(scope): description
+`<type>(<optional scope>): <description>`
 
 Where appropriate, use scopes to identify the affected domain.
 
-Examples:
+For example:
 
-feat(products): add category filtering
+feat(auth): add user registration
 
-fix(auth): prevent expired sessions from being accepted
+fix(api): handle invalid requests
+
+docs: update project documentation
+
+refactor(database): simplify connection handling
 
 test(orders): cover duplicate payment notifications
 
-refactor(database): isolate product repository
+chore: update development dependencies
 
 Do not force every commit into a particular type if another classification is more accurate.
 
